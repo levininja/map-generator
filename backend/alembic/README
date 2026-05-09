@@ -1,0 +1,3 @@
+Alembic migration environment.
+Create migrations with: alembic revision -m "message"
+Run migrations with: alembic upgrade head
