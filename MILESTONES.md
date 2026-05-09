@@ -84,7 +84,7 @@ Renders a hex grid from hardcoded dummy data. Supports pan and zoom at display l
 
 ## M3 — Generation: Tectonics and Terrain (Pipeline Steps 1–9)
 
-**Goal:** Produce an elevation map with geology classification and initial lakes.
+**Goal:** Produce an elevation map with geology classification and initial lakes, accessible from the UI.
 
 **Dependencies:** M2 (data models must define shared types before any stream starts)
 
@@ -282,6 +282,8 @@ Files: `frontend/src/pages/MapViewerPage.tsx`, `frontend/src/components/LayerPan
 
 ### Stream B — Zoom level management
 Files: `frontend/src/hooks/useZoomLevel.ts`, `frontend/src/hooks/useRegionAvailability.ts`, `frontend/src/components/ZoomControls.tsx`
+
+> **M2 debt:** `HexMapCanvas` (M2 Stream D) tracks DeckGL `viewState.zoom` and `useViewportScale` level independently. Whoever implements this stream must unify them — the logical display level should drive DeckGL zoom, not be coupled only by button-click handlers.
 
 - Manage display levels Z1 (1500km) → Z2 (300km) → Z3 (100km): viewport scale only, same L1 data, no API calls
 - Z4 (10km): disabled until L2 data available for current region; triggers region data fetch on unlock

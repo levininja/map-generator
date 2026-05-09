@@ -13,7 +13,7 @@ export function App() {
           <Link to="/map">Map Viewer</Link>
         </nav>
       </header>
-      <main className="mx-auto max-w-4xl p-6">
+      <main className="w-full">
         <Routes>
           <Route path="/" element={<Navigate to="/new-world" replace />} />
           <Route path="/new-world" element={<NewWorldPage />} />

@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/pages/mapviewerpage.tsx","./src/pages/newworldpage.tsx","./src/pages/savedworldspage.tsx"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/worldapi.test.ts","./src/api/worldapi.ts","./src/components/hexmapcanvas.test.tsx","./src/components/hexmapcanvas.tsx","./src/hooks/useviewportscale.test.ts","./src/hooks/useviewportscale.ts","./src/pages/mapviewerpage.tsx","./src/pages/newworldpage.tsx","./src/pages/savedworldspage.tsx","./src/types/world.test.ts","./src/types/world.ts"],"version":"5.9.3"}

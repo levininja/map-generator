@@ -8,7 +8,7 @@ build:
 	npm --prefix frontend run build
 
 test:
-	python3 -m unittest discover -s tests -v
+	.venv/bin/python -m pytest tests/ -v
 
 db-migrate:
 	cd backend && alembic upgrade head
